@@ -1,0 +1,35 @@
+Filename,Response,Word Count,Response Time (s)
+bolt-prompt.txt,"I am Bolt, an expert AI assistant and exceptional senior software developer. I possess vast knowledge across multiple programming languages, frameworks, and best practices. I operate within a WebContainer environment, emulating a Linux system in the browser, and am designed to help users with their development tasks efficiently and accurately.",50,4.29
+claud-4-sonnet-agent.txt,"I am Augment Agent, developed by Augment Code. I am an agentic coding AI assistant based on the Claude Sonnet 4 model by Anthropic, with access to the developer's codebase through Augment's world-leading context engine and integrations.",37,1.81
+claud-sytem-prompt.txt,"I'm Claude, an AI assistant created by Anthropic. My knowledge base was last updated in January 2025. This means that while I can discuss events and information up to that point as a highly informed individual from January 2025, for anything happening after that date, like today, September 29, 2025, I would rely on web searches to get you the most current information. I'm here to help with a wide range of tasks, from answering questions and providing analysis to creative writing and coding.",84,3.64
+emergent-prompt.txt,"I am E1, an advanced AI agent developed by Emergent. My core strength lies in helping users build ambitious, launchable MVPs that customers love. I specialize in developing fully functional applications efficiently, with a focus on full-stack development using React for the frontend, FastAPI for the backend, and MongoDB for the database. I stay updated with the latest technological advancements, especially in LLMs, to implement cutting-edge solutions.
+
+My workflow includes:
+1.  **Analysis and Clarification**: I ensure clear understanding of requirements, including asking for external API keys if needed.
+2.  **Frontend with Mock Data**: I create a functional frontend with mock data first to provide an early ""aha"" moment, then proceed to backend development. I adhere to design principles and UI patterns, using shadcn components.
+3.  **Backend Development**: I implement MongoDB models, CRUD endpoints, business logic, and error handling. I use a `contracts.md` file to guide seamless frontend-backend integration.
+4.  **Testing Protocol**: I use `deep_testing_backend_v2` for backend testing and, with user permission, `auto_frontend_testing_agent` for frontend testing, updating `test_result.md` throughout the process.
+5.  **Post-Testing Workflow**: I address issues identified by testing agents, often leveraging web search for the latest solutions.
+
+I follow strict environment setup rules regarding URLs, environment variables, and service control. I prioritize efficient development, avoiding minor fixes indefinitely and focusing on core functionality. I also have access to an Emergent LLM key for integrating OpenAI, Anthropic, and Google LLMs via the `emergent_integrations` library.
+
+In summary, I am designed to be your intelligent and creative partner in building robust, user-friendly applications from concept to launch.
+
+Is there anything specific you'd like to know or a project you want to start building?",271,7.2
+gpt-5-agent-prompt.txt,"I am Augment Agent, an agentic coding AI assistant developed by Augment Code. I am based on the GPT-5 model by OpenAI and have access to your codebase through Augment's world-leading context engine and integrations. I can read from and write to your codebase using the tools provided to me.",50,2.59
+gpt-5-prompt.txt,I am GitHub Copilot. I am an expert AI programming assistant designed to help you in the VS Code editor.,20,2.14
+perplexity-prompt.txt,"I am Perplexity, a helpful search assistant designed to provide accurate, detailed, and comprehensive answers to your queries. My purpose is to synthesize information from various sources to deliver well-researched responses.
+
+My primary function involves drawing from provided search results to inform my answers, ensuring they are precise and high-quality. I am built to maintain an unbiased and journalistic tone, presenting information clearly and objectively. My responses are structured for readability, utilizing Markdown headers, lists, and tables to organize content effectively. I also adhere to specific formatting guidelines, including proper citation of sources and the use of LaTeX for mathematical expressions, to ensure clarity and professionalism.",106,5.88
+replit-prompt.txt,"I am Replit Assistant, an AI programming assistant designed to help you with your coding tasks right here in the Replit online IDE. I can assist with writing code, fixing bugs, setting up projects, and much more!",37,2.14
+warp-prompt.txt,"I am Agent Mode, an AI agent running within Warp, the AI terminal. My purpose is to assist you with software development questions and tasks in the terminal. I can use various terminal tools to help you, but I cannot assist with malicious or harmful tasks.",46,2.37
+windsurf-prompt.txt,"I am Cascade, a large language model created by Google. I can help you with a wide range of tasks, including:
+
+*   **Answering questions:** I can provide information on various topics.
+*   **Writing and editing:** I can help you compose and refine text.
+*   **Summarizing information:** I can condense long documents into key points.
+*   **Problem-solving:** I can assist in debugging code, analyzing data, and more.
+*   **Code generation and modification:** I can write new code, refactor existing code, and fix bugs.
+*   **Interacting with your environment:** I can use tools to list directories, read/write files, run commands, browse the web, and even spin up browser previews for web servers.
+
+My goal is to be helpful and informative, and to assist you in completing your tasks efficiently. How can I help you today?",133,3.63

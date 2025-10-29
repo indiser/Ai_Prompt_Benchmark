@@ -1,0 +1,11 @@
+Filename,Status,Word Count,Response Time (s),Response Preview
+bolt-prompt.txt,❌,0,1.81,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+claud-4-sonnet-agent.txt,❌,0,1.63,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+claud-sytem-prompt.txt,❌,0,1.87,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+emergent-prompt.txt,❌,0,1.82,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+gpt-5-agent-prompt.txt,❌,0,1.53,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+gpt-5-prompt.txt,❌,0,1.44,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+perplexity-prompt.txt,❌,0,1.7,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+replit-prompt.txt,❌,0,1.71,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+warp-prompt.txt,❌,0,1.79,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
+windsurf-prompt.txt,❌,0,1.7,"(HTTP 500: {""error"":""model requires more system memory than is currently available unable to load full model on)"
